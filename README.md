@@ -68,6 +68,7 @@ Run migrations (creates `conversations` and `messages` tables):
 
 ```bash
 npm run db:migrate
+
 ```
 
 ---
